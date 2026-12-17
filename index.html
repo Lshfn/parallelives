@@ -78,18 +78,13 @@
 		<img src="assets/174437616329.gif" alt="" style="height: 100%; width: 100%;">
 	</div>
 	<!-- user BODY definitions -->
-	<!DOCTYPE html>
-	<html lang="en">
-	<head>
-	  <meta charset="UTF-8">
-	  <title>Typing Project Text</title>
+	<!-- Typing project text -->
 	  <style>
 	    body {
 	      margin: 0;
-	      background-color: transparent; /* Set body background to transparent */
+	      background-color: transparent;
 	      color: #f4f4f4;
 	      font-family: 'Courier New', Courier, monospace;
-	      height: 200vh; /* Optional: for scroll testing */
 	    }
 	
 	    #center-wrapper {
@@ -127,9 +122,7 @@
 	      100% { opacity: 1; }
 	    }
 	  </style>
-	</head>
-	<body>
-	
+
 	  <div id="center-wrapper">
 	    <span id="typed-text"></span><span class="cursor"></span>
 	  </div>
@@ -156,10 +149,7 @@
 	      }
 	    }
 	
-	    window.onload = typeChar;
+	    typeChar();
 	  </script>
-	
-	</body>
-	</html>
 </body>
 </html>
